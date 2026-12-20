@@ -17,7 +17,7 @@ export const PAST_SPEAKERS: Speaker[] = [
   s("Dr. Sam Ankrah", "CEO, Africa Investment Group International", "sam-ankrah"),
   s("Raffaello Follieri", "Chairman and CEO, Follieri Energy Group SA", "raffaello-follieri"),
   s("Dr. Jamie Beaton", "CEO and Co-Founder, Crimson Education", "jamie-beaton"),
-  s("Dr. Priscilla Twumasi", "Economist and Senior Lecturer, University of Ghana", "priscilla-twumasi"),
+  s("Prof. Priscilla Twumasi", "Economist and Associate Professor, University of Ghana", "priscilla-twumasi"),
   s("H.E. Yara Mutola", "Vice President, African Union of Youth Assembly (AUYA), Mozambique", "yara-mutola"),
   s("Nyimbi Odero", "Group Managing Director, Del-York Group", "nyimbi-odero"),
   s("Dr. Theophilus Excel", "Secretary General, Nigeria Council (Nigerian Gas Association)", "theophilus-excel"),
