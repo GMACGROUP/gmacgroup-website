@@ -14,7 +14,7 @@ export function PastSpeakers({ speakers }: { speakers: Speaker[] }) {
     <>
       <ul className="grid grid-cols-2 gap-x-5 gap-y-9 sm:grid-cols-3 lg:grid-cols-6">
         {shown.map((p) => (
-          <li key={p.name} tabIndex={0} className="group outline-none focus-visible:ring-2 focus-visible:ring-accent">
+          <li key={p.name} className="group">
             <Portrait name={p.name} src={p.photo} className="aspect-square w-full" sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 15vw" />
             <p className="mt-3 font-medium leading-snug text-ink">{p.name}</p>
             <p className="mt-1 text-[13px] leading-snug text-ink-500">{p.role}</p>

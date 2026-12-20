@@ -100,12 +100,12 @@ export default async function ProgrammesPage() {
         <div className="wrap">
           <p className="eyebrow"><span className="eyebrow-num">03</span> For institutions</p>
           <h2 id="inst-title" className="display-lg mt-6 max-w-[22ch]">Buy a cohort, or build the capability in house.</h2>
-          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
+          <div className="mt-12 grid grid-cols-1 gap-px bg-rule sm:grid-cols-2">
             {[employability, capacity].map((p) => (
               <Link
                 key={p.slug}
                 href={`/expertise/${p.slug}`}
-                className="group flex flex-col justify-between rounded-xl border border-rule/90 bg-white p-7 sm:p-8 shadow-card hover:shadow-card-hover hover:border-accent/40 transition-all duration-300"
+                className="group flex flex-col justify-between bg-paper py-8 sm:pr-10 [&:nth-child(2)]:sm:pl-10"
               >
                 <div>
                   <p className="text-sm font-semibold tabular-nums text-accent">{p.number}</p>

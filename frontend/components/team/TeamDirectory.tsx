@@ -50,41 +50,29 @@ export function TeamDirectory({ members }: { members: TeamMember[] }) {
             <p className="mt-4 max-w-[34ch] text-[15px] leading-relaxed text-ink-500">{g.remit}</p>
           </header>
 
-          <ul className="grid grid-cols-2 gap-3 sm:gap-6 lg:col-span-9 xl:grid-cols-3">
+          <ul className="grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 lg:col-span-9 xl:grid-cols-4">
             {g.members.map((m) => (
-              <li
-                key={m.id}
-                className="group flex flex-col justify-between rounded-xl border border-rule/90 bg-white p-3.5 sm:p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-card-hover"
-              >
-                <div>
-                  <div className="block overflow-hidden rounded-lg bg-stone/40">
-                    <Portrait
-                      name={m.name}
-                      src={m.photo_url}
-                      className="aspect-[3/4] w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                      sizes="(max-width: 640px) 50vw, (max-width: 1280px) 33vw, 280px"
-                    />
-                  </div>
-
-                  <div className="mt-3 sm:mt-5">
-                    <div className="flex items-start justify-between gap-1">
-                      <span className="font-display text-[0.95rem] font-bold leading-snug text-ink sm:text-[1.35rem]">
-                        {m.name}
-                      </span>
-                      {m.is_lead && (
-                        <span className="hidden sm:inline-block shrink-0 rounded bg-clay/10 px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-label text-clay">
-                          Lead
-                        </span>
-                      )}
-                    </div>
-
-                    <p className="mt-1 text-[12px] leading-snug text-ink-700 sm:text-[14.5px]">
-                      {m.position}
-                    </p>
-                    <p className="mt-0.5 text-[11px] text-ink-500 sm:text-[13.5px]">
-                      {m.country}
-                    </p>
-                  </div>
+              <li key={m.id} className="group">
+                <Portrait name={m.name} src={m.photo_url} className="aspect-[4/5] w-full" sizes="(max-width: 640px) 50vw, (max-width: 1280px) 25vw, 220px" />
+                <div className="mt-4 border-t border-ink/15 pt-3">
+                  <p className="flex items-baseline justify-between gap-2">
+                    <span className="font-display text-xl leading-tight text-ink">{m.name}</span>
+                    {m.is_lead && (
+                      <span className="shrink-0 text-[10.5px] font-medium uppercase tracking-label text-clay">Lead</span>
+                    )}
+                  </p>
+                  <p className="mt-1 text-sm leading-snug text-ink-600">{m.position}</p>
+                  <p className="mt-1 text-sm text-ink-400">{m.country}</p>
+                  {m.linkedin_url && (
+                    <a
+                      href={m.linkedin_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-block text-sm text-accent hover:underline"
+                    >
+                      LinkedIn<span className="sr-only"> profile of {m.name}</span>
+                    </a>
+                  )}
                 </div>
               </li>
             ))}
