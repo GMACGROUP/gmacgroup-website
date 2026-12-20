@@ -37,7 +37,7 @@ export async function generateMetadata({
     return { title: "Team Member Not Found" };
   }
 
-  const description = `${member.name} is ${member.position} based in ${member.country}, working with Gmac Group — a Pan-African research and advisory firm.`;
+  const description = `${member.name} is ${member.position} based in ${member.country}, at Gmac Group, a research, training and advisory firm.`;
 
   return {
     title: `${member.name}`,
@@ -207,9 +207,9 @@ export default async function TeamMemberPage({
                   {overview.initiatives.map((init) => (
                     <li
                       key={init}
-                      className="flex items-center gap-2.5 rounded border border-rule bg-white px-4 py-3 text-[15px] font-medium text-ink shadow-sm"
+                      className="flex items-center gap-2.5 border border-rule bg-white px-4 py-3 text-[15px] font-medium text-ink"
                     >
-                      <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
+                      <span className="h-2 w-2 bg-accent" aria-hidden="true" />
                       {init}
                     </li>
                   ))}
@@ -220,7 +220,7 @@ export default async function TeamMemberPage({
 
           {/* Sidebar: Credentials & Practice */}
           <aside className="lg:col-span-4 space-y-8">
-            <div className="border border-rule bg-white p-6 shadow-sm">
+            <div className="border border-rule bg-white p-6">
               <h3 className="text-xs font-semibold uppercase tracking-label text-ink-400">
                 Core Practice Area
               </h3>
@@ -229,7 +229,8 @@ export default async function TeamMemberPage({
               </p>
             </div>
 
-            <div className="border border-rule bg-white p-6 shadow-sm">
+            {overview.expertise.length > 0 && (
+            <div className="border border-rule bg-white p-6">
               <h3 className="text-xs font-semibold uppercase tracking-label text-ink-400">
                 Practice Focus & Expertise
               </h3>
@@ -237,22 +238,21 @@ export default async function TeamMemberPage({
                 {overview.expertise.map((exp) => (
                   <span
                     key={exp}
-                    className="inline-block rounded bg-paper px-3 py-1.5 text-[13px] font-medium text-ink-700 border border-rule/70"
+                    className="inline-block bg-paper px-3 py-1.5 text-[13px] font-medium text-ink-700 border border-rule/70"
                   >
                     {exp}
                   </span>
                 ))}
               </div>
             </div>
+            )}
 
-            <div className="border border-rule bg-white p-6 shadow-sm">
-              <h3 className="text-xs font-semibold uppercase tracking-label text-ink-400">
-                Education & Credentials
-              </h3>
-              <p className="mt-2 text-[14.5px] leading-relaxed text-ink-600">
-                {overview.education}
-              </p>
-            </div>
+            {overview.education && (
+              <div className="border border-rule bg-white p-6">
+                <h3 className="text-xs font-semibold uppercase tracking-label text-ink-400">Education</h3>
+                <p className="mt-2 text-[14.5px] leading-relaxed text-ink-600">{overview.education}</p>
+              </div>
+            )}
 
             <div className="border-t border-rule pt-4">
               <Link href="/team" className="link-arrow font-medium text-accent hover:text-accent-dark">

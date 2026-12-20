@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Arrow } from "@/components/ui/Arrow";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
-import { PRACTICE_AREAS, ENGAGEMENT_EXAMPLES, FOCUS_MARKETS, SITE } from "@/lib/content/site";
+import { PRACTICE_AREAS, ENGAGEMENT_EXAMPLES, SITE } from "@/lib/content/site";
 
 export const dynamicParams = false;
 
@@ -79,12 +79,6 @@ export default async function PracticeAreaPage({ params }: Props) {
             </ol>
           </section>
 
-          {p.slug === "investment-facilitation" && (
-            <section className="mt-16">
-              <h2 className="eyebrow">Current focus markets</h2>
-              <p className="mt-6 font-display text-2xl leading-relaxed">{FOCUS_MARKETS.join(" · ")}</p>
-            </section>
-          )}
 
           {example && (
             <section className="mt-16 bg-sand p-8 sm:p-10">

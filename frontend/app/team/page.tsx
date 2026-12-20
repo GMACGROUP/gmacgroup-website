@@ -46,7 +46,7 @@ export default async function TeamPage() {
             <AfricaMap className="mt-6" numbered={false} title="Map of Africa marking the countries Gmac Group's team works from." />
             <p className="mt-4 flex items-center gap-2 text-[13px] text-ink-500">
               <span className="inline-block h-2 w-2 rounded-full bg-clay" aria-hidden="true" />
-              Team locations. Shaded: our ten focus markets. One colleague works from the United States.
+              Shaded: the countries our team works from. One colleague works from the United States.
             </p>
           </div>
         </div>

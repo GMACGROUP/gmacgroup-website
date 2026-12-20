@@ -9,7 +9,7 @@ export const SITE = {
   legalName: "Gmac Advisory and Consulting Ltd",
   tagline: "Connecting talent to opportunity.",
   positioning:
-    "Gmac Group is a research and advisory firm that builds human capital, produces decision ready evidence, and connects investors to investable projects across Africa.",
+    "Gmac Group is a research, training and advisory firm. Since 2021 we have convened thousands of students and professionals across Africa, and we bring the same team's research and human capital expertise to institutions.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://gmac-group.com",
   email: "info@gmac-group.com",
   phones: ["+233 20 215 4828", "+234 814 498 8398"],
@@ -23,7 +23,7 @@ export const SITE = {
 
 export const FIGURES = [
   { value: 2000, display: "2,000+", label: "Registrations across our training sessions and impact webinars" },
-  { value: 30, display: "30+", label: "Countries represented among our participants" },
+  { value: 30, display: "30+", label: "Countries represented in our network" },
 ];
 
 /** Team figures are calculated from the live team list (founder included), so they never go stale. */
@@ -86,7 +86,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     band: "Standard to premium, priced to scope",
     deliveredBy: "Research, with Operations and Programmes on fieldwork",
-    note: "Doctoral researchers with quantitative and policy expertise, based in the region, at a fraction of the cost of a London or Washington practice.",
+    note: "Researchers trained in economics and quantitative methods, working from the countries they study.",
     image: "/images/service-policy-research.jpg",
   },
   {
@@ -179,21 +179,21 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     ],
     band: "Tiered by event, entry to premium",
     deliveredBy: "Business Development and Partnerships, with Marketing and Communications and Operations and Programmes",
-    note: "Our training sessions and impact webinars have drawn more than 2,000 registrations from over thirty countries.",
+    note: "Our training sessions and impact webinars have drawn more than 2,000 registrations and over 40 speakers since 2021, with a network spanning more than thirty countries.",
     image: "/images/service-signature-events.jpg",
   },
   {
     slug: "investment-facilitation",
     number: "06",
     title: "Investment Facilitation and Capital Mobilisation",
-    short: "Connecting investors to African startups and investable projects across ten focus markets.",
+    short: "Helping investors understand African markets and meet vetted founders through our pitch convenings.",
     promise: "Africapitalism in practice: African capital, African projects, African returns.",
     whatItIs:
-      "We connect investors to African startups and investable projects, and we mobilise the funds behind them. That means sourcing and vetting opportunities, preparing founders and sponsors so their proposition survives diligence, and convening the room where capital and opportunity meet. The deal flow we present is screened, not forwarded. We do not manage, hold or invest client funds.",
+      "We help investors understand African markets and meet founders worth their time. That means market and sector research, preparing founders so their proposition survives diligence, and convening the room where capital and opportunity meet through our pitch series. The founders we present are vetted, not forwarded. We do not manage, hold or invest client funds.",
     whoFor:
       "Investment funds, angel networks, family offices, development finance institutions, diaspora investors, and the founders seeking capital.",
     deliverables: [
-      "Deal sourcing and screening across our focus markets",
+      "Founder sourcing and screening through our network and pitch series",
       "Investment readiness support for founders and project sponsors",
       "Business plans, financial models and data rooms",
       "Sector, market and regulatory due diligence",
@@ -377,7 +377,7 @@ export const FOUNDER = {
 
 export const TEAMS = [
   { number: "01", name: "Business Development and Partnerships", remit: "Institutional relationships, partner development, sponsorship and framework agreements." },
-  { number: "02", name: "Research", remit: "Applied research, econometric analysis and consulting delivery, led by doctoral researchers with quantitative and policy expertise." },
+  { number: "02", name: "Research", remit: "Applied research, econometric analysis and consulting delivery, by researchers trained in economics and quantitative methods." },
   { number: "03", name: "Marketing and Communications", remit: "Brand, content, campaigns and communications for every programme and event." },
   { number: "04", name: "Graphic Design and Web", remit: "Visual identity, web, print, sales collateral, and event and sponsor deliverables." },
   { number: "05", name: "Operations and Programmes", remit: "Delivery operations, participant experience, logistics and programme quality." },
@@ -389,7 +389,7 @@ export const STORY = {
   growth:
     "The firm started where the need was loudest: training, coaching and convening. Workshops became series. Series became cohorts. Cohorts became a community of young professionals who kept coming back, and who told us plainly what the labour market was doing to them.",
   research:
-    "Alongside that work, a research practice took shape, led by doctoral researchers who wanted to produce evidence about their own markets rather than interpret someone else's. That capability now serves institutions directly: baseline studies, labour market assessments, sector diagnostics and feasibility work.",
+    "Alongside that work, a research practice took shape, built by researchers who wanted to produce evidence about their own markets rather than interpret someone else's. That capability now serves institutions directly: baseline studies, labour market assessments, sector diagnostics and feasibility work.",
   vision:
     "The vision behind Gmac Group is simple. Build the people and build the evidence at the same time, from inside the continent they concern, and hold both to a standard that travels.",
   remote: "Gmac Group works remotely by design. The team assembles around a brief rather than a building.",
@@ -398,9 +398,8 @@ export const STORY = {
 
 export const WHY_GMAC = [
   { title: "Africa based, with genuine local context", body: "We live in the markets we study. Fieldwork starts sooner, respondents answer, and the findings account for how things actually work on the ground." },
-  { title: "Doctoral depth, applied to real decisions", body: "Our research practice is led by doctoral researchers with quantitative and policy expertise. Methodology is documented, defensible and handed over." },
-  { title: "Competitive against Washington and London", body: "Comparable rigour at a materially lower cost base, so more of your budget goes into fieldwork and analysis rather than overhead." },
-  { title: "Reach across the continent", body: "A remote team working from ten countries, with programme participants from more than thirty." },
+  { title: "Research depth, applied to real decisions", body: "Our researchers are trained in economics and quantitative methods. Methodology is documented, defensible and handed over." },
+  { title: "A team in ten countries", body: "Colleagues working remotely from ten countries, and a network of participants from more than thirty." },
   { title: "Dual sided market insight", body: "We serve talent and employers in the same week. That vantage point makes our advice on either side sharper." },
   { title: "Clear scope from the start", body: "Defined practice areas, deliverables and bands. Procurement teams can evaluate us without a discovery process first." },
   { title: "Five specialist teams, one standard", body: "Work is staffed from the teams that own the capability, and the founder stays close to institutional relationships throughout." },

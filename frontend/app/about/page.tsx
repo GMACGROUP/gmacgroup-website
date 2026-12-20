@@ -9,7 +9,7 @@ import { FIGURES, teamFigures, FOUNDER, PARTNERS, PRINCIPLES, SECTORS, SITE, STO
 export const metadata: Metadata = {
   title: "About Gmac Group",
   description:
-    "Founded by Raphael Sochima Ajana, Gmac Group is a Pan-African research and advisory firm specialising in human capital development, labour market research, investment facilitation and capacity building across ten focus markets in Africa.",
+    "Founded by Raphael Sochima Ajana, Gmac Group is a research, training and advisory firm specialising in human capital development, labour market research, investment facilitation and capacity building, with a team working from ten countries.",
   keywords: [
     "about Gmac Group",
     "Raphael Sochima Ajana",
@@ -192,16 +192,13 @@ export default async function AboutPage() {
             </Link>
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
-            <AfricaMap numbered={false} title="Map of Africa marking Gmac Group's focus markets and the countries the team works from." />
+            <AfricaMap numbered={false} title="Map of Africa marking the countries Gmac Group's team works from." />
             <p className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-ink-500">
               <span className="flex items-center gap-2">
                 <span className="inline-block h-3 w-3 border border-accent bg-[#D5E3F3]" aria-hidden="true" />
-                Focus markets
+                Countries our team works from
               </span>
-              <span className="flex items-center gap-2">
-                <span className="inline-block h-2 w-2 rounded-full bg-clay" aria-hidden="true" />
-                Team locations
-              </span>
+              <span>Plus one colleague in the United States</span>
             </p>
           </div>
         </div>

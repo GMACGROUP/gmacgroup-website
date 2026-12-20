@@ -93,8 +93,8 @@ export function Footer() {
             <Logo size="md" />
           </div>
           <p className="mt-6 max-w-sm text-[15px] leading-relaxed">
-            A research and advisory firm that builds human capital, produces decision ready evidence, and connects
-            investors to investable projects across Africa. Remote by design, working from ten countries.
+            A research, training and advisory firm building human capital and decision ready evidence. Convening
+            students and professionals since 2021. Remote by design, working from ten countries.
           </p>
           <div className="mt-6 flex items-center gap-2">
             {socials.map(({ href, label, Icon }) => (

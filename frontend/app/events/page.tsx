@@ -149,8 +149,8 @@ export default async function EventsPage() {
             <div className="lg:col-span-8">
               <h2 id="speakers-title" className="display-lg max-w-[22ch]">Past speakers.</h2>
               <p className="lede mt-6 max-w-[60ch]">
-                Ambassadors, chief executives, economists and founders who have spoken across the NIS Webinar Series and the
-                Leadership 2050 Summit since 2021.
+                More than 40 ambassadors, chief executives, economists and founders have spoken across the NIS Webinar Series,
+                the Leadership 2050 Summit and our workshops since 2021. A selection is below.
               </p>
             </div>
           </div>

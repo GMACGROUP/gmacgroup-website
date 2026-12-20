@@ -1,5 +1,4 @@
 import { AfricaMap } from "@/components/editorial/AfricaMap";
-import { FOCUS_MARKETS } from "@/lib/content/site";
 
 export function WhereWeWork() {
   return (
@@ -7,12 +6,12 @@ export function WhereWeWork() {
       <div className="wrap grid grid-cols-1 items-center gap-12 py-16 lg:grid-cols-12 lg:py-20">
         <div className="lg:col-span-5">
           <p className="eyebrow">
-            <span className="eyebrow-num">Fig. 1</span> Where we work
+            <span className="eyebrow-num">Fig. 1</span> Where our team works
           </p>
-          <h2 id="where-title" className="display-md mt-6">Ten focus markets, one regional team.</h2>
+          <h2 id="where-title" className="display-md mt-6">One team, ten countries.</h2>
           <p className="mt-5 max-w-[46ch] text-[16px] leading-relaxed text-ink-500">
-            Fieldwork, programmes and partnerships across {FOCUS_MARKETS.length} markets in West, East and Southern Africa,
-            delivered by colleagues who live in the region.
+            Our colleagues work remotely from Ghana, Nigeria, Zambia, Zimbabwe, Tanzania, Rwanda, Cameroon, Burkina Faso,
+            Botswana and the United States, so we bring first-hand knowledge of the markets we write about.
           </p>
         </div>
         <div className="lg:col-span-6 lg:col-start-7">

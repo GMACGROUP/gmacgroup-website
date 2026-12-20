@@ -51,7 +51,7 @@ export default async function ResearchPage() {
               Evidence produced <em className="heading-aside">inside the markets it describes.</em>
             </h1>
             <p className="lede self-end lg:col-span-4">
-              Our research practice is led by doctoral researchers with quantitative and policy expertise, working from the
+              Our research practice is run by researchers trained in economics and quantitative methods, working from the
               countries they study.
             </p>
           </div>

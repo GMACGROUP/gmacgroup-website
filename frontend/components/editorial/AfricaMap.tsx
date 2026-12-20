@@ -4,14 +4,15 @@ type Props = {
   className?: string;
   /** "light" for paper backgrounds, "dark" for ink backgrounds */
   tone?: "light" | "dark";
-  /** Number the ten focus markets and list them in a legend */
+  /** Number the countries the team works from and list them in a legend */
   numbered?: boolean;
   /** Mark the countries the team works from */
   showTeam?: boolean;
   title?: string;
 };
 
-const FOCUS_ORDER = ["Ghana", "Nigeria", "Côte d’Ivoire", "Togo", "Cameroon", "Rwanda", "Tanzania", "Malawi", "Zambia", "Botswana"];
+// Shaded: the African countries our colleagues work from (a tenth colleague is in the United States).
+const FOCUS_ORDER = ["Ghana", "Nigeria", "Burkina Faso", "Cameroon", "Rwanda", "Tanzania", "Zambia", "Zimbabwe", "Botswana"];
 
 export function AfricaMap({ className = "", tone = "light", numbered = true, showTeam = true, title }: Props) {
   const dark = tone === "dark";
@@ -23,16 +24,15 @@ export function AfricaMap({ className = "", tone = "light", numbered = true, sho
   const labelInk = dark ? "#FFFFFF" : "#0E1A2B";
 
   const focus = FOCUS_ORDER.map((n) => AFRICA.find((c) => c.name === n)).filter(Boolean) as typeof AFRICA;
+  const shaded = new Set(FOCUS_ORDER);
   const team = AFRICA.filter((c) => c.team);
 
   // Nudges for markers that would otherwise collide in dense West Africa
   const nudge: Record<string, [number, number]> = {
     Ghana: [-4, 6],
-    Togo: [6, -10],
-    "Côte d’Ivoire": [-14, 0],
+    "Burkina Faso": [-6, -6],
     Nigeria: [4, 4],
     Rwanda: [-10, -4],
-    Malawi: [10, 0],
   };
 
   return (
@@ -44,7 +44,7 @@ export function AfricaMap({ className = "", tone = "light", numbered = true, sho
         className="h-auto w-full drop-shadow-sm"
       >
         <title id="africa-map-title">
-          {title ?? `Map of Africa marking Gmac Group's ten focus markets: ${FOCUS_ORDER.join(", ")}.`}
+          {title ?? `Map of Africa marking the countries Gmac Group's team works from: ${FOCUS_ORDER.join(", ")}, plus one colleague in the United States.`}
         </title>
 
         <defs>
@@ -74,16 +74,16 @@ export function AfricaMap({ className = "", tone = "light", numbered = true, sho
             <path
               key={c.name}
               d={c.d}
-              fill={c.focus ? focusFill : land}
-              stroke={c.focus ? focusStroke : border}
-              strokeWidth={c.focus ? 1.6 : 0.85}
+              fill={shaded.has(c.name) ? focusFill : land}
+              stroke={shaded.has(c.name) ? focusStroke : border}
+              strokeWidth={shaded.has(c.name) ? 1.6 : 0.85}
               strokeLinejoin="round"
               className="transition-colors duration-150"
             />
           ))}
         </g>
 
-        {showTeam && (
+        {showTeam && !numbered && (
           <g>
             {team.map((c) => {
               const [dx, dy] = nudge[c.name] ?? [0, 0];
@@ -123,7 +123,7 @@ export function AfricaMap({ className = "", tone = "light", numbered = true, sho
 
       {numbered && (
         <figcaption className={`mt-6 text-[13px] ${dark ? "text-white/70" : "text-ink-500"}`}>
-          <ol className="grid grid-cols-2 gap-x-6 gap-y-1.5 sm:grid-cols-5">
+          <ol className="grid grid-cols-2 gap-x-6 gap-y-1.5 sm:grid-cols-3">
             {FOCUS_ORDER.map((n, i) => (
               <li key={n} className="flex items-baseline gap-2">
                 <span className={`tabular-nums ${dark ? "text-accent-soft" : "text-accent"}`}>{String(i + 1).padStart(2, "0")}</span>
@@ -131,12 +131,7 @@ export function AfricaMap({ className = "", tone = "light", numbered = true, sho
               </li>
             ))}
           </ol>
-          {showTeam && (
-            <p className="mt-4 flex items-center gap-2">
-              <span className="inline-block h-2 w-2 rounded-full bg-clay" aria-hidden="true" />
-              Countries our team works from (the tenth is the United States)
-            </p>
-          )}
+          <p className="mt-4">Plus one colleague in the United States.</p>
         </figcaption>
       )}
     </figure>
